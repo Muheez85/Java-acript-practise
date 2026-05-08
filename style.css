@@ -1,0 +1,24 @@
+body{
+    margin: 0;
+    padding: 0 ;
+    background-color: aliceblue;
+}
+.container {
+    margin: 0 auto;
+    width: 50%;
+}
+
+.container input {
+    padding: 10px;
+    border-radius: 3px;
+    border: none;
+    background-color: antiquewhite;
+    font-weight: bolder;
+}
+.container button {
+   border: none;
+   padding: 16px 30px;
+   border-radius: 70px;
+   font-weight: bolder;
+   font-size: 0.8rem;
+}
